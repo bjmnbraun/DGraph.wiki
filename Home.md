@@ -1,1 +1,1 @@
-https://github.com/bjmnbraun/DGraph/wiki/Example:-PD-graph-of-very-similar,-aligned-sequences
+https://github.com/bjmnbraun/DGraph/wiki/Example:-PD-graph-of-highly-similar-sequences
