@@ -1,6 +1,6 @@
 This approach works well for protein-coding sequences of any length. The distances will reflect pairwise PD scores after alignment, so the sequences must align somewhat well for the figure to be interesting.
 
-We will align with a program such as clustalw, convert the alignment to a FASTA (with alignment dashes `-` included). We will then use the un-windowed PD distance feature of DGraph and finally use DGraph to create the figure.
+We will align with a program such as clustalw, convert the alignment to a FASTA using Jalview (with alignment dashes `-` included). We will then use the un-windowed PD distance feature of DGraph and finally use DGraph to create the figure.
 
 1. Align with Clustal and export an aln file or similar
 2. Open the alignment file in Jalview
