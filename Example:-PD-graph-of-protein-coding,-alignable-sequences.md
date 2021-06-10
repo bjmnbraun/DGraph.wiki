@@ -1,4 +1,4 @@
-This approach works well for protein-coding sequences of any length. The distances will reflect pairwise PD scores after alignment, so the sequences must align somewhat well for the figure to be interesting.
+This approach works well for protein-coding sequences of any length. The distances will reflect pairwise PD scores over the entire sequences after alignment, so the sequences must be very similar for this distance to be interesting.
 
 We will align with a program such as clustalw, convert the alignment to a FASTA using Jalview (with alignment dashes `-` included). We will then use the un-windowed PD distance feature of DGraph and finally use DGraph to create the figure.
 
